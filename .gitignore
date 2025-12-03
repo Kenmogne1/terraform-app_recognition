@@ -1,0 +1,36 @@
+# --- TERRAFORM BACKEND & STATE FILES ---
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+crash.*.log
+
+# --- TERRAFORM BACKEND LOCKS ---
+.terraform.lock.hcl
+
+# --- TERRAFORM WORKING DIRECTORY ---
+.terraform/
+.terraform/*
+
+# --- SENSITIVE OUTPUTS FILES ---
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# --- LOGS ---
+*.log
+
+# --- LOCAL OVERRIDE FILES ---
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# --- SSH KEYS & CREDENTIALS ---
+*.pem
+*.key
+
+
+
